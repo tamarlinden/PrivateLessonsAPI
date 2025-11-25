@@ -1,0 +1,6 @@
+@PrivateLessonsAPI_HostAddress = http://localhost:5030
+
+GET {{PrivateLessonsAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
